@@ -15,12 +15,13 @@ const About = () => {
               className="relative"
             >
               <div className="absolute -inset-4 bg-blue-600/10 rounded-[3rem] blur-2xl"></div>
-              <img 
-                src="https://dl.dropboxusercontent.com/scl/fi/hg0uxxbfcprnu9k240vcj/OIP-1.webp" 
-                alt="Dr Ashish Bhanot - Fistula Specialist in Delhi" 
-                className="relative z-10 w-full rounded-[2.5rem] shadow-2xl border-8 border-white"
-                referrerPolicy="no-referrer"
-              />
+              <div className="relative z-10 aspect-[4/5] overflow-hidden rounded-[2.5rem] shadow-2xl border-8 border-white">
+                <img 
+                  src="https://storage.googleapis.com/ai-studio-bucket-946852852754-us-west1/doctor/Dr-Ashish-bhanot.png" 
+                  alt="Dr Ashish Bhanot - Fistula Specialist in Delhi" 
+                  className="w-full h-full object-cover"
+                />
+              </div>
             </motion.div>
 
             <motion.div 

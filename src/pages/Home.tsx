@@ -33,7 +33,7 @@ const Home = () => {
                 World Leader in Complex Fistula Surgery
               </div>
               
-              <h1 className="text-6xl lg:text-7xl font-black text-slate-900 leading-[1.1] tracking-tight">
+              <h1 className="text-4xl sm:text-5xl lg:text-7xl font-black text-slate-900 leading-[1.15] tracking-tight mb-6">
                 Restoring Health with <span className="text-blue-600">Precision</span> & Care.
               </h1>
               
@@ -84,10 +84,9 @@ const Home = () => {
               <div className="absolute -inset-4 bg-blue-600/5 rounded-full blur-3xl"></div>
               <div className="relative aspect-[4/5] overflow-hidden rounded-[2.5rem] shadow-2xl border-[12px] border-white">
                 <img 
-                  src="https://dl.dropboxusercontent.com/scl/fi/hg0uxxbfcprnu9k240vcj/OIP-1.webp" 
+                  src="https://storage.googleapis.com/ai-studio-bucket-946852852754-us-west1/doctor/Dr-Ashish-bhanot.png" 
                   alt="Dr Ashish Bhanot - Fistula Specialist in Delhi" 
                   className="w-full h-full object-cover"
-                  referrerPolicy="no-referrer"
                 />
               </div>
               
